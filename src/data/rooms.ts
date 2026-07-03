@@ -1,0 +1,55 @@
+import { Room } from "@/types";
+
+export const rooms: Room[] = [
+  {
+    id: "deluxe",
+    name: "Deluxe Room",
+    description: "Elegantly designed deluxe room with modern amenities and warm decor. Perfect for solo travelers or couples seeking comfort and style during their Jaipur visit.",
+    price: "₹1,999 / night",
+    image: "https://images.unsplash.com/photo-1631049307262-da0ec9d70304?w=800&q=80",
+    images: [
+      "https://images.unsplash.com/photo-1631049307262-da0ec9d70304?w=800&q=80",
+      "https://images.unsplash.com/photo-1611892440504-42a792e24d32?w=800&q=80",
+      "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800&q=80",
+    ],
+    capacity: "2 Adults",
+    area: "250 sq ft",
+    features: ["King Bed", "AC", "Smart TV", "Mini Fridge", "Tea/Coffee Maker"],
+    facilities: ["Free WiFi", "Daily Housekeeping", "Hot Water", "Work Desk"],
+    rating: 4.7,
+  },
+  {
+    id: "family-suite",
+    name: "Family Suite",
+    description: "Spacious family suite with separate living area. Ideal for families and groups exploring the Pink City together.",
+    price: "₹3,499 / night",
+    image: "https://images.unsplash.com/photo-1566665797739-1674de7a421a?w=800&q=80",
+    images: [
+      "https://images.unsplash.com/photo-1566665797739-1674de7a421a?w=800&q=80",
+      "https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800&q=80",
+      "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=800&q=80",
+    ],
+    capacity: "4 Adults + 2 Kids",
+    area: "450 sq ft",
+    features: ["2 Queen Beds", "AC", "Living Area", "Smart TV", "Mini Fridge", "Sofa"],
+    facilities: ["Free WiFi", "Daily Housekeeping", "Hot Water", "Work Desk", "Parking"],
+    rating: 4.9,
+  },
+  {
+    id: "premium-balcony",
+    name: "Premium Balcony Room",
+    description: "Our finest room featuring a private balcony with city views. Experience luxury living with premium furnishings and personalized service.",
+    price: "₹2,999 / night",
+    image: "https://images.unsplash.com/photo-1590490359683-658d3d23f972?w=800&q=80",
+    images: [
+      "https://images.unsplash.com/photo-1590490359683-658d3d23f972?w=800&q=80",
+      "https://images.unsplash.com/photo-1590490360182-c33d57733427?w=800&q=80",
+      "https://images.unsplash.com/photo-1560185007-5b5e8b6c1b3f?w=800&q=80",
+    ],
+    capacity: "2 Adults",
+    area: "350 sq ft",
+    features: ["King Bed", "Private Balcony", "City View", "AC", "Smart TV", "Mini Bar"],
+    facilities: ["Free WiFi", "Daily Housekeeping", "Hot Water", "Work Desk", "Room Service"],
+    rating: 4.8,
+  },
+];
