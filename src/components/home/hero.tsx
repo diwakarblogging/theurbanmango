@@ -25,7 +25,8 @@ export default function Hero() {
   useEffect(() => { setMounted(true) }, [])
 
   return (
-    <section className="relative h-screen min-h-[700px] w-full overflow-hidden">
+    <>
+    <section className="relative h-screen min-h-[600px] md:min-h-[700px] w-full overflow-hidden">
       <Image
         src="https://images.unsplash.com/photo-1631049307262-da0ec9d70304?w=1600&q=80"
         alt="Luxury hotel room at The Urban Mango"
@@ -90,7 +91,7 @@ export default function Hero() {
         initial={{ opacity: 0, y: 50 }}
         animate={mounted ? { opacity: 1, y: 0 } : { opacity: 0, y: 50 }}
         transition={{ duration: 0.8, delay: 1.2 }}
-        className="absolute bottom-6 left-1/2 z-30 w-full max-w-4xl -translate-x-1/2 px-4"
+        className="hidden md:block absolute bottom-6 left-1/2 z-30 w-full max-w-4xl -translate-x-1/2 px-4"
       >
         <div className="mx-auto rounded-2xl bg-[#1a1a2e]/90 backdrop-blur-xl p-3 shadow-2xl border border-white/10">
           <div className="flex flex-col items-center gap-3 sm:flex-row sm:gap-3">
@@ -162,5 +163,46 @@ export default function Hero() {
         <ChevronDown className="h-6 w-6 text-white/60" />
       </motion.div>
     </section>
+
+    <motion.div
+      initial={{ opacity: 0, y: 30 }}
+      key="mobile-booking"
+      animate={mounted ? { opacity: 1, y: 0 } : { opacity: 0, y: 30 }}
+      transition={{ duration: 0.6, delay: 0.3 }}
+      className="md:hidden relative -mt-10 z-10 px-4"
+    >
+      <div className="mx-auto max-w-4xl rounded-2xl bg-card border border-border shadow-xl p-3">
+        <div className="flex flex-col items-center gap-3 sm:flex-row">
+          <div className="flex w-full items-center gap-3 rounded-xl bg-muted/50 px-4 py-3 sm:w-auto">
+            <Calendar className="h-5 w-5 shrink-0 text-primary" />
+            <div>
+              <p className="text-xs font-medium text-muted-foreground">Check-in</p>
+              <p className="text-sm font-semibold text-foreground">Select Date</p>
+            </div>
+          </div>
+          <div className="flex w-full items-center gap-3 rounded-xl bg-muted/50 px-4 py-3 sm:w-auto">
+            <Calendar className="h-5 w-5 shrink-0 text-primary" />
+            <div>
+              <p className="text-xs font-medium text-muted-foreground">Check-out</p>
+              <p className="text-sm font-semibold text-foreground">Select Date</p>
+            </div>
+          </div>
+          <div className="flex w-full items-center gap-3 rounded-xl bg-muted/50 px-4 py-3 sm:w-auto">
+            <Users className="h-5 w-5 shrink-0 text-primary" />
+            <div>
+              <p className="text-xs font-medium text-muted-foreground">Guests</p>
+              <p className="text-sm font-semibold text-foreground">2 Adults</p>
+            </div>
+          </div>
+          <Button
+            size="lg"
+            className="w-full rounded-xl bg-primary text-primary-foreground hover:bg-primary-dark shadow-lg sm:w-auto font-semibold"
+          >
+            Check Availability
+          </Button>
+        </div>
+      </div>
+    </motion.div>
+    </>
   )
 }
